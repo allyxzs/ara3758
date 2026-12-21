@@ -1,0 +1,33 @@
+{
+ "n": 3758,
+ "name": "Focus & Pomodoro Rhythm & Rest Estimator",
+ "function": "estimates rhythm over focus days: active and rest totals, active share of the day and an effort score from your own hours",
+ "palette": "#f43f5e",
+ "layout": "bench",
+ "port": 37580,
+ "defaults": [
+  6.0,
+  30.0,
+  8.0,
+  5.0
+ ],
+ "result": [
+  180.0,
+  240.0,
+  25.0,
+  60.0
+ ],
+ "inputs": [
+  "Active hours per day",
+  "Days",
+  "Rest hours per day",
+  "Intensity (1-10)"
+ ],
+ "outputs": [
+  "Active hours total",
+  "Rest hours total",
+  "Active share of day (%)",
+  "Effort score"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"68\" r=\"38\" fill=\"none\" stroke=\"#f43f5e\" stroke-width=\"8\"/><path d=\"M60 68 V44 M60 68 L78 78\" stroke=\"#f43f5e\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M46 14 H74 M60 14 V30\" stroke=\"#f43f5e\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
